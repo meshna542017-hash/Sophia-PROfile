@@ -1,0 +1,41 @@
+body {
+  background-color: antiquewhite;
+  color: black;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+h1 {
+  color: black;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+h2 {
+  font-size: 30px;
+  text-transform: uppercase;
+}
+
+p {
+  font-size: 20px;
+  line-height: 1.6;
+}
+img {
+  width: 400px;
+  border-radius: 20px;
+}
+#about {
+  background-color: firebrick;
+  color: whitesmoke;
+}
+#city {
+  background-color: deeppink;
+  color: aliceblue;
+}
+#gallery {
+  background-color: blue;
+}
+div {
+  margin: 20px;
+  padding: 20px;
+  border: 5px dotted black;
+}
